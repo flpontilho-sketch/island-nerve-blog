@@ -1,0 +1,40 @@
+# Clinic blog served by GitHub Pages. Banyan publishes approved posts to
+# _articles/ through its GitHub App; nothing else writes here.
+title: "Island Nerve Institute Blog"
+description: "Plain-language articles from Island Nerve Institute."
+url: "https://flpontilho-sketch.github.io"
+baseurl: "/island-nerve-blog"
+lang: en-US
+clinic_site: "https://islandnerve.pages.dev"
+clinic_name: "Island Nerve Institute"
+timezone: "Pacific/Honolulu"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+
+collections:
+  articles:
+    output: true
+    permalink: /:name/
+
+defaults:
+  - scope:
+      type: articles
+    values:
+      layout: article
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+feed:
+  collections:
+    articles:
+      path: "/feed.xml"
+
+exclude:
+  - README.md
