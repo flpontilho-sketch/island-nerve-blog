@@ -4,6 +4,7 @@ slug: "crps-after-injury-or-surgery-diagnosis-and-non-invasive-care"
 description: "Learn how CRPS is diagnosed, why early assessment matters, and what to know about graded therapy, mirror therapy, PEMF, and laser options."
 date: "2026-12-10T00:48:47.035Z"
 author: "Island Nerve Institute"
+category: "Neuropathy"
 auto: true
 sources:
   - title: "Management of Neuropathic Pain in Complex Regional Pain Syndrome: A Comprehensive Review."

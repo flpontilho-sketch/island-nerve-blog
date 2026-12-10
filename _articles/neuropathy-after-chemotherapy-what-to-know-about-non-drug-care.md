@@ -4,6 +4,7 @@ slug: "neuropathy-after-chemotherapy-what-to-know-about-non-drug-care"
 description: "Learn how exercise, rehabilitation, acupuncture, and practical safety steps may help with chemotherapy-related neuropathy."
 date: "2026-12-10T00:48:54.402Z"
 author: "Island Nerve Institute"
+category: "Neuropathy"
 auto: true
 sources:
   - title: "Narrative review of non-pharmacological interventions for chemotherapy-induced peripheral neuropathy: exercise, physical therapy, cryotherapy and acupuncture."
