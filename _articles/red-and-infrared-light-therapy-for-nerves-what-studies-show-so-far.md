@@ -4,7 +4,8 @@ slug: "red-and-infrared-light-therapy-for-nerves-what-studies-show-so-far"
 description: "Learn what red and near-infrared light therapy may do for nerve symptoms—and why early research is not proof of nerve repair."
 date: "2026-12-05T19:01:12.965Z"
 author: "Island Nerve Institute"
-image: "/assets/images/red-and-infrared-light-therapy-for-nerves-what-studies-show-so-far.png"
+category: "Neuropathy"
+image: "/assets/images/red-and-infrared-light-therapy-for-nerves-what-studies-show-so-far.jpg"
 image_alt: "A small light therapy panel glows red beside a closed notebook on a pale wood table in a softly lit room."
 auto: true
 sources:

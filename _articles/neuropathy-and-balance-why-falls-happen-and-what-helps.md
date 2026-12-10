@@ -4,7 +4,8 @@ slug: "neuropathy-and-balance-why-falls-happen-and-what-helps"
 description: "Learn how neuropathy can affect balance, which non-drug approaches researchers study, and how to make walking and your home safer."
 date: "2026-12-03T19:02:00.736Z"
 author: "Island Nerve Institute"
-image: "/assets/images/neuropathy-and-balance-why-falls-happen-and-what-helps.png"
+category: "Wellness Tips"
+image: "/assets/images/neuropathy-and-balance-why-falls-happen-and-what-helps.jpg"
 image_alt: "A well-lit, uncluttered home hallway has a secure handrail, supportive shoes beside a bench, and a night-light."
 auto: true
 sources:

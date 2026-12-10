@@ -4,7 +4,8 @@ slug: "living-with-chronic-nerve-pain-caring-for-mind-and-body-together"
 description: "Learn how sleep, stress, mood, and movement interact with nerve pain, and how a care team can help you build a manageable plan."
 date: "2026-12-07T19:01:47.150Z"
 author: "Island Nerve Institute"
-image: "/assets/images/living-with-chronic-nerve-pain-caring-for-mind-and-body-together.png"
+category: "Wellness Tips"
+image: "/assets/images/living-with-chronic-nerve-pain-caring-for-mind-and-body-together.jpg"
 image_alt: "A sunlit armchair with a blue cushion sits beside a folded blanket, walking shoes, and a glass of water."
 auto: true
 sources:

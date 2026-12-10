@@ -4,7 +4,8 @@ slug: "idiopathic-peripheral-neuropathy-what-it-means-when-no-cause-is-found"
 description: "Learn what idiopathic peripheral neuropathy means, what to ask about testing, and how to plan symptom care and follow-up with your clinician."
 date: "2026-12-09T19:04:16.509Z"
 author: "Island Nerve Institute"
-image: "/assets/images/idiopathic-peripheral-neuropathy-what-it-means-when-no-cause-is-found.png"
+category: "Neuropathy"
+image: "/assets/images/idiopathic-peripheral-neuropathy-what-it-means-when-no-cause-is-found.jpg"
 image_alt: "Supportive walking shoes sit beside a folded blue blanket and a small plant on a sunlit wooden bench."
 auto: true
 sources:
