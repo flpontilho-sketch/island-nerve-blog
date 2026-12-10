@@ -5,6 +5,8 @@ description: "Learn how CRPS is diagnosed, why early assessment matters, and wha
 date: "2026-12-10T00:48:47.035Z"
 author: "Island Nerve Institute"
 category: "Neuropathy"
+image: "/assets/images/crps-after-injury-or-surgery-diagnosis-and-non-invasive-care.jpg"
+image_alt: "A sunlit home recovery corner with a rolled green exercise mat, a small round mirror on a wooden stool beside a folded blue towel, a soft ball and a glass of water."
 auto: true
 sources:
   - title: "Management of Neuropathic Pain in Complex Regional Pain Syndrome: A Comprehensive Review."
