@@ -2,11 +2,11 @@
 title: "CRPS After Injury or Surgery: Diagnosis and Non-Invasive Care"
 slug: "crps-after-injury-or-surgery-diagnosis-and-non-invasive-care"
 description: "Learn how CRPS is diagnosed, why early assessment matters, and what to know about graded therapy, mirror therapy, PEMF, and laser options."
-date: "2026-12-10T00:48:47.035Z"
+date: "2026-12-10T00:48:49.226Z"
 author: "Island Nerve Institute"
 category: "Neuropathy"
-image: "/assets/images/crps-after-injury-or-surgery-diagnosis-and-non-invasive-care.jpg"
-image_alt: "A sunlit home recovery corner with a rolled green exercise mat, a small round mirror on a wooden stool beside a folded blue towel, a soft ball and a glass of water."
+image: "/assets/images/crps-after-injury-or-surgery-diagnosis-and-non-invasive-care-77a2e3a7.jpg"
+image_alt: "Softly lit river stones, curved linen, and a leafy branch on pale oak, with ample open space in a calm sage and ivory palette."
 auto: true
 sources:
   - title: "Management of Neuropathic Pain in Complex Regional Pain Syndrome: A Comprehensive Review."
